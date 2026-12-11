@@ -1,0 +1,54 @@
+# vindu module for logiswitch (https://github.com/lmrisdal/logiswitch):
+# switches the default audio device when a Logitech G522 headset turns on or
+# off. Used as `programs.logiswitch` in ../vindu.yaml.
+description: Switches the default audio device when a Logitech G522 headset turns on or off
+package: github:lmrisdal/logiswitch
+requires:
+  - winget:Microsoft.DotNet.DesktopRuntime.10
+
+options:
+  startWithWindows:
+    type: boolean
+    description: Start logiswitch when you sign in (its "Start with Windows" tray option)
+  headsetName:
+    type: string
+    description: Text in the headset's device names
+    example: G522
+  fallbackOutput:
+    type: string
+    description: Text in the name of the output device to use while the headset is off
+    example: NuForce
+  switchInput:
+    type: boolean
+    description: Also switch the default microphone
+  offDelay:
+    type: integer
+    description: Milliseconds to wait after the headset turns off before switching
+    example: 2000
+  respectManualChoice:
+    type: boolean
+    description: Only switch when the current default is the headset or the fallback, leaving devices you picked by hand alone
+  statusPoll:
+    type: integer
+    description: Seconds between checks of the headset state, as a safety net
+    example: 60
+  trayIcon:
+    type: enum
+    values: [Percent, Bar]
+    description: How the tray icon shows the battery level
+
+resources:
+  # The same value logiswitch's own tray option writes.
+  - if: startWithWindows
+    registry:
+      HKCU\Software\Microsoft\Windows\CurrentVersion\Run:
+        logiswitch: '"${package.dir}\logiswitch.exe"'
+  - json: '%APPDATA%\logiswitch\config.json'
+    set:
+      HeadsetNameMatch: ${headsetName}
+      FallbackOutputNameMatch: ${fallbackOutput}
+      SwitchInput: ${switchInput}
+      OffDelayMs: ${offDelay}
+      RespectManualChoice: ${respectManualChoice}
+      StatusPollSeconds: ${statusPoll}
+      TrayIconStyle: ${trayIcon}
