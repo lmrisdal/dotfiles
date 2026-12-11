@@ -1,5 +1,30 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# WSL and the development environment inside it. Toolchains go in each
+# project's dev container, not here.
+programs:
+  windowsTerminal:
+    enable: true
+    defaultProfile: Ubuntu
+    fontFace: JetBrainsMono Nerd Font # shows the icons in starship and eza
+
 wsl:
   defaultDistro: Ubuntu
   distros:
-    Ubuntu: true
+    Ubuntu:
+      user: lars
+      enableSystemd: true
+      docker: true
+      apt:
+        build-essential: true
+        gh: true
+        starship: true
+        eza: true
+        zoxide: true
+      git:
+        userName: Lars Risdal
+        userEmail: larsrisdal@gmail.com
+        defaultBranch: main
+      scripts:
+        setup: wsl/setup.sh # runs again whenever the file changes
+  config:
+    autoMemoryReclaim: gradual # give memory Docker used back to Windows

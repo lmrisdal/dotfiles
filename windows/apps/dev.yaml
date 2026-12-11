@@ -5,6 +5,7 @@ packages:
     Casey.Just: true
     Git.Git: true
     GitHub.cli: true
+    Microsoft.VisualStudioCode: true # opens projects in WSL and their dev containers
     NSSM.NSSM: true
     Python.Launcher: true
     Python.Python.3.13: true
