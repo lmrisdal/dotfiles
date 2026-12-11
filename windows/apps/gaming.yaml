@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Launchers, overlays and game capture.
+packages:
+  winget:
+    # Launchers
+    Blizzard.BattleNet: true
+    ElectronicArts.EADesktop: true
+    EpicGames.EpicOnlineServices: true
+    HeroicGamesLauncher.HeroicGamesLauncher: true
+    Overwolf.CurseForge: true
+    Ubisoft.Connect: true
+    Valve.Steam: true
+    brianlima.uwphook: true
+
+    # Tuning and overlays
+    ForceAutoHDR.7gxycn08: true
+    Futuremark.FuturemarkSystemInfo: true
+    Guru3D.Afterburner: true
+    Guru3D.RTSS: true
+    Reshade.Setup.AddonsSupport: true
+
+settings:
+  gaming:
+    captureAudio: true
+    captureMicrophone: false
+    captureMouseCursor: true
+    enableGameRecording: false
+    recordWhatHappened: false

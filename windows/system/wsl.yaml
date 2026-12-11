@@ -1,0 +1,5 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+wsl:
+  defaultDistro: Ubuntu
+  distros:
+    Ubuntu: true

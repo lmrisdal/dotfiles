@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# File Explorer.
+settings:
+  explorer:
+    launchTo: thisPc
+    separateProcess: false
+    showCheckBoxes: false
+    showFileExtensions: true
+    showFileIconOnThumbnails: true
+    showFrequentFolders: false
+    showFullPathInTitleBar: false
+    showHidden: false
+    showPopUpDescriptions: true
+    showProtectedSystemFiles: false
+    showRecentFiles: false
+    showStatusBar: true
+    showThumbnails: true

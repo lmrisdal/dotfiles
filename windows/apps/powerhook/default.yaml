@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+modules:
+  powerhook: module.yaml
+
+programs:
+  powerhook:
+    enable: true
+    service: true
+    allowedIps: 10.0.30.200

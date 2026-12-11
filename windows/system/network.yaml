@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Network and sharing.
+settings:
+  network:
+    autoDetectProxy: true
+    bypassProxyForLocal: false
+    fileAndPrinterSharingOnPrivate: false
+    fileAndPrinterSharingOnPublic: false
+    networkDiscoveryOnPrivate: true
+    networkDiscoveryOnPublic: false
+    useProxyServer: false
+    useSetupScript: false

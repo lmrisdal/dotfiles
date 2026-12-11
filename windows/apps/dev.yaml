@@ -1,0 +1,19 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Development tools and AI apps.
+packages:
+  winget:
+    Casey.Just: true
+    Git.Git: true
+    GitHub.cli: true
+    NSSM.NSSM: true
+    Python.Launcher: true
+    Python.Python.3.13: true
+    Starship.Starship: true
+
+    Anthropic.Claude: true
+    ElementLabs.LMStudio: true
+    OpenAI.ChatGPT: true
+  scoop:
+    enable: true
+    apps:
+      https://github.com/lmrisdal/vindu/releases/download/dev/vindu.json: true

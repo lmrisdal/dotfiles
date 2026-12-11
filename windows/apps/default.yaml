@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Package lists, then one folder per app vindu configures: its default.yaml
+# enables and configures it, and module.yaml (when the app isn't built into
+# vindu) defines it. Comment out a line to leave it out.
+imports:
+  # Package lists
+  - base.yaml
+  - dev.yaml
+  - gaming.yaml
+
+  # Configured apps
+  - logiswitch/default.yaml
+  - powerhook/default.yaml

@@ -1,0 +1,41 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Everyday apps.
+packages:
+  winget:
+    # Utilities
+    AgileBits.1Password: true
+    AltSnap.AltSnap: true
+    AntibodySoftware.WizTree: true
+    Balena.Etcher: true
+    M2Team.NanaZip: true
+    Notepad++.Notepad++: true
+    QL-Win.QuickLook: true
+    Sandboxie.Plus: true
+    SumatraPDF.SumatraPDF: true
+    DEVCOM.JetBrainsMonoNerdFont: true
+
+    # Shell customisation
+    RamenSoftware.Windhawk: true
+    StartIsBack.StartAllBack: true
+    rcmaehl.MSEdgeRedirect: true
+
+    # Hardware
+    Logitech.GHUB: true
+    REALiX.HWiNFO: true
+    Rem0o.FanControl: true
+
+    # Network
+    Deskflow.Deskflow: true
+    LocalSend.LocalSend: true
+    Proton.ProtonVPN: true
+    Tailscale.Tailscale: true
+
+    # Web, chat and media
+    clsid2.mpc-hc: true
+    Discord.Discord: true
+    Google.Chrome: true
+    jeffvli.Feishin: true
+    OBSProject.OBSStudio: true
+    Spotify.Spotify: true
+  msstore:
+    XPFM6KZ5SD704G: true

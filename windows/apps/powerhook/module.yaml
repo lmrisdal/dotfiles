@@ -1,6 +1,6 @@
 # vindu module for powerhook (https://github.com/lmrisdal/powerhook): suspend,
 # power off or restart this PC over HTTP. Used as `programs.powerhook` in
-# ../vindu.yaml.
+# default.yaml.
 #
 # powerhook runs as a LocalSystem service, so it is installed by its own
 # installer into Program Files (not as a github: package, which would put the
@@ -27,6 +27,6 @@ resources:
         (Get-Service powerhook -ErrorAction SilentlyContinue) -and
         (& "$env:ProgramFiles\powerhook\powerhook.exe" version) -eq
         "Powerhook $((irm https://api.github.com/repos/lmrisdal/powerhook/releases/latest).tag_name)"
-      apply: '& ([scriptblock]::Create((irm https://raw.githubusercontent.com/lmrisdal/powerhook/v0.1.2/packaging/install.ps1))) -Token yes -AllowedIps ${allowedIps} -Firewall yes'
+      apply: "& ([scriptblock]::Create((irm https://raw.githubusercontent.com/lmrisdal/powerhook/v0.1.3/packaging/install.ps1))) -Token yes -AllowedIps ${allowedIps} -Firewall yes"
       undo: '& "$env:ProgramFiles\powerhook\powerhook.exe" uninstall --yes --keep-config'
       admin: true

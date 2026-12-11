@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+modules:
+  logiswitch: module.yaml
+
+programs:
+  logiswitch:
+    enable: true
+    startWithWindows: true
+    headsetName: G522
+    fallbackOutput: EDIFIER M60
+    switchInput: true
+    offDelay: 2000
+    respectManualChoice: true
+    statusPoll: 60
+    trayIcon: Bar

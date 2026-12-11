@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Privacy.
+settings:
+  privacy:
+    enableAdvertisingId: false
+    enableInkingAndTypingPersonalization: false
+    enableLocationServices: true
+    enableTailoredExperiences: false
+    improveInkingAndTyping: false
+    storeActivityHistory: false
+    trackAppLaunches: false

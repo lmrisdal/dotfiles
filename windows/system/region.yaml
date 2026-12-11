@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Formats for dates, times and numbers.
+settings:
+  region:
+    decimalSymbol: ","
+    digitGroupingSymbol: "\u00a0"
+    firstDayOfWeek: monday
+    longDate: dddd, d MMMM yyyy
+    longTime: HH:mm:ss
+    measurementSystem: metric
+    shortDate: yyyy-MM-dd
+    shortTime: HH:mm

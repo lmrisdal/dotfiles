@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# System-wide settings and sound.
+settings:
+  system:
+    enableClipboardHistory: true
+    enableDeveloperMode: true
+    enableLongPaths: true
+    enableStorageSense: true
+    nearbySharing: off
+    storageSenseCadence: lowDiskSpace
+    storageSenseDeleteTempFiles: true
+    sudo: newWindow
+  sound:
+    soundScheme: windowsDefault
