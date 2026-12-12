@@ -2,17 +2,37 @@
 # again: each step checks first.
 set -eu
 
-# Start the starship prompt and zoxide (the `z` command) in bash.
-for line in 'eval "$(starship init bash)"' 'eval "$(zoxide init bash)"'; do
-    grep -qxF "$line" ~/.bashrc || echo "$line" >> ~/.bashrc
-done
+# zsh-autocomplete isn't packaged for Ubuntu, so clone it.
+autocomplete=~/.local/share/zsh-autocomplete
+[ -d "$autocomplete" ] ||
+    git clone --depth 1 https://github.com/marlonrichert/zsh-autocomplete.git "$autocomplete"
 
-# Aliases. ~/.bashrc loads ~/.bash_aliases; this file is rewritten on every
-# run, so edit the aliases here.
-cat > ~/.bash_aliases <<'EOF'
+# Ubuntu's /etc/zsh/zshrc runs compinit itself; zsh-autocomplete needs to be
+# the one that does.
+echo 'skip_global_compinit=1' > ~/.zshenv
+
+# ~/.zshrc is rewritten on every run, so edit the shell config here.
+cat > ~/.zshrc <<'EOF'
+# Must come before anything else that touches completion.
+source ~/.local/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh
+
+# zsh keeps no history unless told where and how much.
+HISTFILE=~/.zsh_history
+HISTSIZE=10000
+SAVEHIST=10000
+setopt share_history hist_ignore_dups
+
+# Case-insensitive completion.
+zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
+
 alias c='clear'
-alias cd='z'
 alias ls='eza -l --icons --no-user --no-time --no-filesize --no-permissions'
 alias lg='eza'
 alias ..='cd ..'
+
+eval "$(starship init zsh)"
+source /usr/share/zsh-autosuggestions/zsh-autosuggestions.zsh
+
+# zoxide defines `cd` (and `cdi`), with completion. It must come last.
+eval "$(zoxide init zsh --cmd cd)"
 EOF

@@ -20,11 +20,14 @@ wsl:
         starship: true
         eza: true
         zoxide: true
+        zsh: true
+        zsh-autosuggestions: true
       git:
         userName: Lars Risdal
         userEmail: larsrisdal@gmail.com
         defaultBranch: main
       scripts:
         setup: wsl/setup.sh # runs again whenever the file changes
+        shell: { run: chsh -s /usr/bin/zsh lars, user: root } # zsh as login shell
   config:
     autoMemoryReclaim: gradual # give memory Docker used back to Windows
