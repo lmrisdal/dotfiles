@@ -9,5 +9,6 @@ imports:
   - gaming.yaml
 
   # Configured apps
+  - altsnap/default.yaml
   - logiswitch/default.yaml
   - powerhook/default.yaml

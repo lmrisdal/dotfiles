@@ -1,0 +1,29 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+programs:
+  altsnap:
+    enable: true
+    focusWhenDragging: true
+    autoSnap: off
+    processBlacklist:
+      - StartMenuExperienceHost.exe
+      - SearchApp.exe
+      - mstsc.exe
+      - msrdc.exe
+      - osk.exe
+      - Virtual PC.exe
+      - LeagueClient.exe
+      - LeagueClientUx.exe
+      - LeagueClientUxRender.exe
+      - dota2.exe
+      - wow.exe
+      - WowClassic.exe
+
+# Starts AltSnap as administrator at sign-in, without a UAC prompt, so it can
+# also move elevated windows.
+scheduledTasks:
+  AltSnap:
+    enable: true
+    command: '%APPDATA%\AltSnap\AltSnap.exe'
+    trigger: logon
+    delaySeconds: 10
+    runWithHighestPrivileges: true

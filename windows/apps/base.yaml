@@ -4,7 +4,6 @@ packages:
   winget:
     # Utilities
     AgileBits.1Password: true
-    AltSnap.AltSnap: true
     AntibodySoftware.WizTree: true
     Balena.Etcher: true
     M2Team.NanaZip: true
