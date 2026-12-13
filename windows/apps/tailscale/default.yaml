@@ -1,5 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
-# Signs in to my Headscale server; signing in itself is still done by hand.
+# Uses my Headscale account: switches to it, or signs in to it on a new PC
+# (apply prints a link to approve).
 programs:
   tailscale:
     enable: true
