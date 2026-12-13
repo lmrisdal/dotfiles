@@ -11,7 +11,7 @@ tweaks:
   enableIpv6Tunnels: true
   enableLockScreen: true
   enableModernStandby: true
-  enableNotepadAi: true
+  enableNotepadAi: false
   enableNotificationCenter: true
   enablePaintAi: false
   enableRecall: false

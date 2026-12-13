@@ -1,11 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
 # Entry point, like nix-config/modules/default.nix.
 imports:
-  # Everything installed: package lists and the apps vindu configures.
-  # Imported by file, not as a folder, so a line commented out in
-  # apps/default.yaml really leaves that file out.
   - apps/default.yaml
-
-  # Windows settings and tweaks, one file per area. Importing a folder loads
-  # every .yaml file directly in it.
   - system
+  - debloat.yaml
