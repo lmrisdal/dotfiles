@@ -4,7 +4,6 @@ settings:
   privacy:
     enableAdvertisingId: false
     enableInkingAndTypingPersonalization: false
-    enableLocationServices: true
     enableTailoredExperiences: false
     improveInkingAndTyping: false
     storeActivityHistory: false

@@ -1,28 +1,14 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
 # Tweaks without a page in Settings.
 tweaks:
-  blurLogonBackground: true
-  classicStartMenu: false
-  enableClickToDo: true
   enableConsumerFeatures: false
   enableDeliveryOptimization: false
   enableHibernation: false
   enableHyperV: true
-  enableIpv6Tunnels: true
-  enableLockScreen: true
-  enableModernStandby: true
   enableNotepadAi: false
-  enableNotificationCenter: true
   enablePaintAi: false
   enableRecall: false
-  enableSandbox: false
-  enableSvchostSplitting: true
-  enableWpbt: true
   hardwareClockUtc: true
-  ipv6: enabled
-  multiplaneOverlay: enabled
-  numLockOnStartup: false
-  showDetailedLogonStatus: false
   showSettingsHome: false
   showStartRecommendedSection: false
-  warnOnRdpFiles: true
+  enableWidgets: false

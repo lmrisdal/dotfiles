@@ -3,24 +3,15 @@
 settings:
   personalization:
     appMode: dark
-    showAccentColorOnStartAndTaskbar: false
-    showAccentColorOnTitleBars: false
-    transparencyEffects: true
-    wallpaperFit: fill
     windowsMode: dark
   desktop:
-    showIcons: true
     showRecycleBin: false
-    showWindowsVersion: false
   taskbar:
     alignment: left
-    autoHide: false
-    combineButtons: always
     position: left
     search: hidden
     showCopilot: false
     showEndTask: true
-    showOnAllDisplays: false
     showTaskView: false
   start:
     showAccountNotifications: false
@@ -28,8 +19,6 @@ settings:
     showRecentlyAddedApps: false
     showRecommendations: false
     showRecommendedFiles: false
-  multitasking:
-    snapWindows: true
   notifications:
     showTips: false
     suggestFinishingSetup: false

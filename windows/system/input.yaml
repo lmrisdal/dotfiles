@@ -2,29 +2,12 @@
 # Keyboard, mouse and accessibility.
 settings:
   keyboard:
-    cursorBlinkRate: 530
     inputLanguageHotkey: none
     keyboardLayoutHotkey: none
-    repeatDelay: 1
-    repeatRate: 31
   mouse:
     acceleration: false
-    charactersToScroll: 3
-    doubleClickSpeed: 500
-    linesToScroll: 3
     pointerSpeed: 8
-    pointerTrails: 0
-    primaryButton: left
-    scrollInactiveWindows: true
-    showPointerLocationOnCtrl: false
   accessibility:
-    animationEffects: true
-    dismissNotificationsAfter: 5
     filterKeysShortcut: false
-    monoAudio: false
-    mouseKeys: false
-    mouseKeysShortcut: true
     stickyKeysShortcut: false
-    textCursorThickness: 1
     toggleKeysShortcut: false
-    underlineAccessKeys: false
