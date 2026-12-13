@@ -1,0 +1,6 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+# Signs in to my Headscale server; signing in itself is still done by hand.
+programs:
+  tailscale:
+    enable: true
+    loginServer: https://headscale.lmgr.io

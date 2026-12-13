@@ -12,3 +12,4 @@ imports:
   - altsnap/default.yaml
   - logiswitch/default.yaml
   - powerhook/default.yaml
+  - tailscale/default.yaml

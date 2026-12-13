@@ -27,7 +27,6 @@ packages:
     Deskflow.Deskflow: true
     LocalSend.LocalSend: true
     Proton.ProtonVPN: true
-    Tailscale.Tailscale: true
 
     # Web, chat and media
     clsid2.mpc-hc: true
