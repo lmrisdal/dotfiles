@@ -5,15 +5,6 @@ programs:
     focusWhenDragging: true
     autoSnap: off
     processBlacklist:
-      - StartMenuExperienceHost.exe
-      - SearchApp.exe
-      - mstsc.exe
-      - msrdc.exe
-      - osk.exe
-      - Virtual PC.exe
-      - LeagueClient.exe
-      - LeagueClientUx.exe
-      - LeagueClientUxRender.exe
       - dota2.exe
       - wow.exe
       - WowClassic.exe
