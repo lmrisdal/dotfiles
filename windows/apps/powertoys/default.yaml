@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+programs:
+  powertoys:
+    enable: true
+    package: winget:Microsoft.PowerToys
+    startAtLogin: true
+    runAsAdministrator: false
+    theme: system
+    showTrayIcon: true
+    downloadUpdatesAutomatically: true
+    showWhatsNewAfterUpdates: true
+    utilities:
+      fancyZones: true
+      peek: true
+    # extraSettings: # any other setting: <utility>.<path in its settings.json>

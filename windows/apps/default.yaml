@@ -14,3 +14,4 @@ imports:
   - powerhook/default.yaml
   - tailscale/default.yaml
   - fancontrol/default.yaml
+  - powertoys/default.yaml

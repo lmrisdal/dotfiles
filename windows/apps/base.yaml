@@ -8,7 +8,7 @@ packages:
     Balena.Etcher: true
     M2Team.NanaZip: true
     Notepad++.Notepad++: true
-    QL-Win.QuickLook: true
+    QL-Win.QuickLook: false
     Sandboxie.Plus: true
     SumatraPDF.SumatraPDF: true
     DEVCOM.JetBrainsMonoNerdFont: true
