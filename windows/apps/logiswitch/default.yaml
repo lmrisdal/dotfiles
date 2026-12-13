@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
-modules:
-  logiswitch: module.yaml
+imports:
+  - module.yaml # defines programs.logiswitch
 
 programs:
   logiswitch:

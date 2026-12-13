@@ -1,6 +1,7 @@
 # vindu module for logiswitch (https://github.com/lmrisdal/logiswitch):
 # switches the default audio device when a Logitech G522 headset turns on or
 # off. Used as `programs.logiswitch` in default.yaml.
+module: logiswitch
 description: Switches the default audio device when a Logitech G522 headset turns on or off
 package: github:lmrisdal/logiswitch
 requires:

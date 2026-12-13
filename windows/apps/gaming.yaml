@@ -3,21 +3,21 @@
 packages:
   winget:
     # Launchers
-    Blizzard.BattleNet: true
-    ElectronicArts.EADesktop: true
-    EpicGames.EpicOnlineServices: true
-    HeroicGamesLauncher.HeroicGamesLauncher: true
-    Overwolf.CurseForge: true
-    Ubisoft.Connect: true
     Valve.Steam: true
-    brianlima.uwphook: true
+    Blizzard.BattleNet:
+      enable: true
+      args: [--location, 'C:\Program Files\Battle.net']
+    Overwolf.CurseForge: true
+    # Ubisoft.Connect: true
+    # HeroicGamesLauncher.HeroicGamesLauncher: true
+    # ElectronicArts.EADesktop: true
+    # brianlima.uwphook: true
 
     # Tuning and overlays
     ForceAutoHDR.7gxycn08: true
     Futuremark.FuturemarkSystemInfo: true
     Guru3D.Afterburner: true
     Guru3D.RTSS: true
-    Reshade.Setup.AddonsSupport: true
 
 settings:
   gaming:

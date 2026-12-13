@@ -25,6 +25,19 @@ setopt share_history hist_ignore_dups
 # Case-insensitive completion.
 zstyle ':completion:*' matcher-list 'm:{a-zA-Z}={A-Za-z}'
 
+# Rust's cargo and rustup, when installed.
+[ -f ~/.cargo/env ] && source ~/.cargo/env
+
+# Run Windows programs without typing .exe
+command_not_found_handler() {
+  if (( $+commands[$1.exe] )); then
+    "$1.exe" "${@:2}"
+  else
+    print -u2 "zsh: command not found: $1"
+    return 127
+  fi
+}
+
 alias c='clear'
 alias ls='eza -l --icons --no-user --no-time --no-filesize --no-permissions'
 alias lg='eza'

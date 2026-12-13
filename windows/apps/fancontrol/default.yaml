@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
+
+packages:
+  winget:
+    Rem0o.FanControl: true
+
+files:
+  fancontrol_config:
+    enable: true
+    target: 'C:\Program Files (x86)\FanControl\Configurations\userConfig.json'
+    source: "userConfig.json"

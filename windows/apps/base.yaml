@@ -21,7 +21,6 @@ packages:
     # Hardware
     Logitech.GHUB: true
     REALiX.HWiNFO: true
-    Rem0o.FanControl: true
 
     # Network
     Deskflow.Deskflow: true
@@ -29,11 +28,11 @@ packages:
     Proton.ProtonVPN: true
 
     # Web, chat and media
-    clsid2.mpc-hc: true
+    MPC-BE.MPC-BE: true
     Discord.Discord: true
     Google.Chrome: true
     jeffvli.Feishin: true
     OBSProject.OBSStudio: true
     Spotify.Spotify: true
   msstore:
-    XPFM6KZ5SD704G: true
+    9PFXXSHC64H3: true
