@@ -2,6 +2,7 @@
 # Power, sleep and buttons.
 settings:
   power:
+    enableHibernation: false
     energySaverAt: 30
     hibernateAfter: 2880
     hibernateAfterOnBattery: 2880

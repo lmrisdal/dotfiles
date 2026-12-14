@@ -26,3 +26,9 @@ settings:
     captureMouseCursor: true
     enableGameRecording: true
     recordWhatHappened: false
+    xboxMode: pc
+    xboxModeHomeApp: xbox
+    startInXboxMode: false
+    showXboxModeInTaskView: true
+    confirmEnterXboxMode: true
+    confirmExitXboxMode: true

@@ -1,14 +1,5 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/lmrisdal/vindu/main/schema.json
-# Tweaks without a page in Settings.
+# Changes that fit no settings area.
 tweaks:
   enableConsumerFeatures: false
-  enableDeliveryOptimization: false
-  enableHibernation: false
-  enableHyperV: true
-  enableNotepadAi: false
-  enablePaintAi: false
-  enableRecall: false
   hardwareClockUtc: true
-  showSettingsHome: false
-  showStartRecommendedSection: false
-  enableWidgets: false

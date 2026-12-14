@@ -8,6 +8,7 @@ settings:
     showRecycleBin: false
   taskbar:
     alignment: left
+    enableWidgets: false
     position: left
     search: hidden
     showCopilot: false
@@ -19,6 +20,7 @@ settings:
     showRecentlyAddedApps: false
     showRecommendations: false
     showRecommendedFiles: false
+    showRecommendedSection: false
   notifications:
     showTips: false
     suggestFinishingSetup: false

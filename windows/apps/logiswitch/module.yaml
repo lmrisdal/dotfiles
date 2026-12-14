@@ -42,8 +42,7 @@ resources:
   # The same value logiswitch's own tray option writes.
   - if: startWithWindows
     registry:
-      HKCU\Software\Microsoft\Windows\CurrentVersion\Run:
-        logiswitch: '"${package.dir}\logiswitch.exe"'
+      HKCU\Software\Microsoft\Windows\CurrentVersion\Run\logiswitch: '"${package.dir}\logiswitch.exe"'
   - json: '%APPDATA%\logiswitch\config.json'
     set:
       HeadsetNameMatch: ${headsetName}

@@ -4,6 +4,10 @@ settings:
   system:
     enableClipboardHistory: true
     enableDeveloperMode: true
+    enableHyperV: true
     enableLongPaths: true
     enableStorageSense: true
+    showSettingsHome: false
     sudo: inline
+  windowsUpdate:
+    enableDeliveryOptimization: false
